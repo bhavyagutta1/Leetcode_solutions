@@ -55,4 +55,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/bhavyagutta1/Leetcode_solutions/tree/master/0739-daily-temperatures) |
+## Math
+|  |
+| ------- |
+| [2235-add-two-integers](https://github.com/bhavyagutta1/Leetcode_solutions/tree/master/2235-add-two-integers) |
 <!---LeetCode Topics End-->
